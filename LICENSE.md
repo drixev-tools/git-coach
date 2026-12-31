@@ -19,8 +19,8 @@ free of charge, subject to the following conditions:
 
 ## Source Code
 
-The source code of this software is proprietary and confidential.
-No rights to the source code are granted under this license.
+The source code is public so that anyone can read it. This software is not open source,
+and no rights to the source code are granted beyond the terms above.
 
 ## Disclaimer
 

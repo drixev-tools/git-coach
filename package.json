@@ -4,6 +4,7 @@
   "description": "Transparent Git workflows with visible command suggestions",
   "version": "1.1.0",
   "publisher": "drixev",
+  "license": "SEE LICENSE IN LICENSE.md",
   "repository": {
     "type": "git",
     "url": "https://github.com/drixev-tools/git-coach"
